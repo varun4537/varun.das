@@ -2,32 +2,36 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prime Time — The Riemann hypothesis side by side</title>
 <style>
-*{box-sizing:border-box}body{--ink:#20231f;--red:#d43f20;--mint:#a5dfcb;--gold:#ffcd51;background:#fff9eb;color:var(--ink);margin:0;font:17px/1.52 Arial,sans-serif}main{width:min(1160px,91%);margin:auto}header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:23px 0;border-bottom:2px solid}b.logo{display:flex;align-items:center;gap:10px;font:bold 29px Georgia;letter-spacing:-1.6px}button,summary{cursor:pointer;color:inherit}button{background:transparent;font:bold 15px Arial;border:1.6px solid;border-radius:50px;padding:12px 19px;transition:.18s}button:hover{transform:translateY(-2px);background:#ffe6ad}button:active{transform:translateY(1px)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #168879;outline-offset:4px}button:disabled{opacity:.35;cursor:default;transform:none;background:none}#motion{font: bold 13px monospace;padding:9px 13px}article{display:grid;grid-template-columns:41% 53%;justify-content:space-between;align-items:center;padding:clamp(32px,6vh,74px) 0;min-height: min(72vh,750px)}h1{font: bold clamp(48px,5.4vw,78px)/1 Georgia;letter-spacing:-.06em;margin:21px 0 25px}em{color:var(--red);white-space:nowrap}p{margin:0 0 14px}#copy{font-size:clamp(17px,1.4vw,20px);max-width:43ch}.tag,.small,summary{font: bold 13px/1.5 'Courier New',monospace;letter-spacing:1.2px;text-transform:uppercase}.tag{display:flex;gap:10px;align-items:center}.tag b{background:var(--gold);border:1.6px solid;padding:2px 9px;border-radius:6px}aside{border:2px solid;border-radius:23px;overflow:hidden;box-shadow:5px 5px;background:#fffdf6}#art{background-color:#e3f3eb;background-image:linear-gradient(#45816620 1px,transparent 1px),linear-gradient(90deg,#45816620 1px,transparent 1px);background-size:25px 25px}svg{display:block;width:100%;overflow:hidden}svg text{fill:var(--ink);font:bold 19px monospace;text-anchor:middle}svg .big{font:bold 40px Georgia}#controls{border-top:2px solid;padding:18px 24px;min-height:105px;text-align:center}#controls button{padding:10px 18px;background:var(--gold);box-shadow:2px 2px}#controls button[aria-pressed=false]{background:#fff9eb}#hint{font-size:15px;margin:9px 0 0;line-height:1.35}.row{justify-content:center;flex-wrap:wrap}input{accent-color:#d43f20;width:65%;cursor:grab}output{font:bold 18px monospace}footer{border-top:2px solid;padding:21px 0}#next{background:var(--ink);color:white;border-color:var(--ink);padding:15px 24px}nav{gap:5px}nav button{border:0;padding:9px 12px;border-radius:9px;font-size:14px}nav button[aria-current=true]{background:var(--mint)}details{margin:8px 0 32px;color:#54564e;max-width:850px;font-size:15px}summary{margin-bottom:12px;font-size:12px}a{color:inherit}.bob{animation:bob 1.75s ease-in-out infinite}.pop{animation:pop .45s ease-out}.blink{transform-origin:0 -10px;animation:blink 4s infinite}.run{animation:bob .38s alternate infinite}.off *{animation:none!important;transition:none!important}@keyframes bob{50%{transform:translateY(-6px) rotate(-2deg)}}@keyframes blink{47%,53%{transform:scaleY(1)}50%{transform:scaleY(.06)}}@keyframes pop{from{opacity:.3;transform:translateY(12px)}}
-@media(max-width:1020px){nav button{font-size:0;padding:7px;background:#ded9cb;border-radius:50%}nav button[aria-current=true]{background:var(--red)}article{grid-template-columns:43% 53%}#controls{padding:14px 10px}}
-@media(max-width:730px){main{max-width:540px}article{display:block;padding:23px 0 30px}header{padding:13px 0}b.logo{font-size:24px}h1{font-size:clamp(39px,9vw,52px);margin:12px 0 15px}aside{margin-top:20px}#copy{font-size:16px}footer{gap:5px}footer #prev,#next{padding:12px;font-size:14px}nav button{padding:5px}.tag{font-size:12px}#controls button{padding:9px 13px}#hint{font-size:14px}nav{gap:4px}}
+*{box-sizing:border-box}body{--ink:#20231f;--red:#d43f20;--mint:#a5dfcb;--gold:#ffcd51;background:#fff9eb;color:var(--ink);margin:0;font:17px/1.52 Arial,sans-serif}main{width:min(1160px,91%);margin:auto}header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:23px 0;border-bottom:2px solid}b.logo{display:flex;align-items:center;gap:10px;font:bold 29px Georgia;letter-spacing:-1.6px}button,summary{cursor:pointer;color:inherit}button{background:transparent;font:bold 15px Arial;border:1.6px solid;border-radius:50px;padding:12px 19px;transition:.18s}button:hover{transform:translateY(-2px);background:#ffe6ad}button:active{transform:translateY(1px)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #168879;outline-offset:4px}button:disabled{opacity:.35;cursor:default;transform:none;background:none}#motion{font: bold 13px monospace;padding:9px 13px}article{display:grid;grid-template-columns:41% 53%;justify-content:space-between;align-items:center;padding:clamp(32px,6vh,74px) 0;min-height: min(72vh,750px)}h1{font: bold clamp(48px,5.4vw,78px)/1 Georgia;letter-spacing:-.06em;margin:21px 0 25px}em{color:var(--red);white-space:nowrap}p{margin:0 0 14px}#copy{font-size:clamp(17px,1.4vw,20px);max-width:43ch}.tag,.small,summary{font: bold 13px/1.5 'Courier New',monospace;letter-spacing:1.2px;text-transform:uppercase}.tag{display:flex;gap:10px;align-items:center}.tag b{background:var(--gold);border:1.6px solid;padding:2px 9px;border-radius:6px}aside{border:2px solid;border-radius:23px;overflow:hidden;box-shadow:5px 5px;background:#fffdf6}.art{background-color:#e3f3eb;background-image:linear-gradient(#45816620 1px,transparent 1px),linear-gradient(90deg,#45816620 1px,transparent 1px);background-size:25px 25px}svg{display:block;width:100%;overflow:hidden}svg text{fill:var(--ink);font:bold 19px monospace;text-anchor:middle}svg .big{font:bold 40px Georgia}.controls{border-top:2px solid;padding:18px 24px;min-height:105px;text-align:center}.controls button{padding:10px 18px;background:var(--gold);box-shadow:2px 2px}.controls button[aria-pressed=false]{background:#fff9eb}.hint{font-size:15px;margin:9px 0 0;line-height:1.35}.row{justify-content:center;flex-wrap:wrap}input{accent-color:#d43f20;width:65%;cursor:grab}output{font:bold 18px monospace}footer{border-top:2px solid;padding:21px 0}#next{background:var(--ink);color:white;border-color:var(--ink);padding:15px 24px}nav{gap:5px}nav button{border:0;padding:9px 12px;border-radius:9px;font-size:14px}nav button[aria-current=true]{background:var(--mint)}details{margin:8px 0 32px;color:#54564e;max-width:850px;font-size:15px}summary{margin-bottom:12px;font-size:12px}a{color:inherit}.bob{animation:bob 1.75s ease-in-out infinite}.pop{animation:pop .45s ease-out}.blink{transform-origin:0 -10px;animation:blink 4s infinite}.run{animation:bob .38s alternate infinite}.off *{animation:none!important;transition:none!important}@keyframes bob{50%{transform:translateY(-6px) rotate(-2deg)}}@keyframes blink{47%,53%{transform:scaleY(1)}50%{transform:scaleY(.06)}}@keyframes pop{from{opacity:.3;transform:translateY(12px)}}
+@media(max-width:1020px){nav button{font-size:0;padding:7px;background:#ded9cb;border-radius:50%}nav button[aria-current=true]{background:var(--red)}article{grid-template-columns:43% 53%}.controls{padding:14px 10px}}
+@media(max-width:730px){main{max-width:540px}article{display:block;padding:23px 0 30px}header{padding:13px 0}b.logo{font-size:24px}h1{font-size:clamp(39px,9vw,52px);margin:12px 0 15px}aside{margin-top:20px}#copy{font-size:16px}footer{gap:5px}footer #prev,#next{padding:12px;font-size:14px}nav button{padding:5px}.tag{font-size:12px}.controls button{padding:9px 13px}.hint{font-size:14px}nav{gap:4px}}
 @keyframes shuffle{from{transform:translateX(var(--shift))}}.shuffle{animation:shuffle .65s cubic-bezier(.23,1.42,.5,1)}@media(max-width:380px){footer #prev,#next{padding:10px 8px}#motion{font-size:11px;padding:9px}b.logo{font-size:21px}}
 main{width:min(1100px,94%)}header{padding:13px 0}header a{font:bold 14px Arial;text-decoration:none}header a:hover{text-decoration:underline}
 nav{margin:15px auto;gap:4px}nav button{flex:1;font: bold 14px Arial;padding:9px 2px;background:none;border-radius:7px}nav button[aria-current=true]{background:var(--ink);color:white}
-#intro{text-align:center;margin:23px auto 17px}h1{font-size:clamp(32px,4.2vw,56px);margin:9px 0 13px}#intro p{margin:auto;max-width:850px;text-wrap:balance}.stamp{font:bold 13px monospace;text-transform:uppercase;letter-spacing:1.4px;background:var(--gold);border:1.5px solid;padding:4px 10px;border-radius:5px;display:inline-block}
-#pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}aside{border-radius:16px;box-shadow:3px 4px}h2{font:bold 23px Georgia;margin:0;padding:7px;text-align:center;background:var(--mint);border-bottom:2px solid}aside+aside h2{background:#ffc3aa}.scene{background-color:#e6f5ec;background-image:linear-gradient(#45816617 1px,transparent 1px),linear-gradient(90deg,#45816617 1px,transparent 1px);background-size:23px 23px;border-bottom:1.5px solid}aside+aside .scene{background-color:#fff0df}aside p{margin:14px 19px;font-size:16px;line-height:1.42}svg text{font-size:20px}svg .big{font-size:34px}
-footer{border:none;gap:10px;padding:18px 0}#play{background:var(--gold);min-width:105px}input{flex:1;min-width:0;width:100%;accent-color:var(--ink);margin:0;height:32px}#next,#prev,#play{padding:12px 18px;white-space:nowrap}#phase{text-align:center;margin:21px auto 0;font:bold 16px/1.4 Georgia;min-height:23px}details{max-width:none;margin-top:0;border-top:1px solid;padding:15px 0}details p{max-width:80ch}
-@media(max-width:790px){nav button{font-size:0;background:#ece4d4}nav button:before{content:attr(data-index);font-size:14px}#pair{gap:10px}aside p{font-size:15px;margin:12px}#intro{margin:14px auto}h2{font-size:19px}}
-@media(max-width:600px){header a{font-size:12px}#intro p{font-size:14px;line-height:1.4}h1{font-size:30px}h2{font-size:16px}#pair{gap:7px}aside{border-radius:9px;box-shadow:1px 2px}aside p{font-size:14px;line-height:1.35;margin:9px;overflow-wrap:anywhere}.stamp{font-size:11px}nav{margin:10px 0}#phase{font-size:15px;margin:14px auto 0}footer{display:grid;grid-template-columns:1fr 1fr 1fr;padding:4px 0 16px;gap:5px}footer input{grid-column:1/-1;grid-row:1}footer #prev,#next,#play{min-width:0;padding:10px 4px;font-size:13px}svg text{font-size:25px}svg .big{font-size:35px}}
+.intro{text-align:center;margin:23px auto 17px}h1{font-size:clamp(32px,4.2vw,56px);margin:9px 0 13px}.intro p{margin:auto;max-width:850px;text-wrap:balance}.stamp{font:bold 13px monospace;text-transform:uppercase;letter-spacing:1.4px;background:var(--gold);border:1.5px solid;padding:4px 10px;border-radius:5px;display:inline-block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}aside{border-radius:16px;box-shadow:3px 4px}h3{font:bold 23px Georgia;margin:0;padding:7px;text-align:center;background:var(--mint);border-bottom:2px solid}aside+aside h3{background:#ffc3aa}.scene{background-color:#e6f5ec;background-image:linear-gradient(#45816617 1px,transparent 1px),linear-gradient(90deg,#45816617 1px,transparent 1px);background-size:23px 23px;border-bottom:1.5px solid}aside+aside .scene{background-color:#fff0df}aside p{margin:14px 19px;font-size:16px;line-height:1.42}svg text{font-size:20px}svg .big{font-size:34px}
+footer{border:none;gap:10px;padding:18px 0}.play{background:var(--gold);min-width:105px}input{flex:1;min-width:0;width:100%;accent-color:var(--ink);margin:0;height:32px}#next,#prev,.play{padding:12px 18px;white-space:nowrap}.phase{text-align:center;margin:21px auto 0;font:bold 16px/1.4 Georgia;min-height:23px}details{max-width:none;margin-top:0;border-top:1px solid;padding:15px 0}details p{max-width:80ch}
+@media(max-width:790px){nav button{font-size:0;background:#ece4d4}nav button:before{content:attr(data-index);font-size:14px}.pair{gap:10px}aside p{font-size:15px;margin:12px}.intro{margin:14px auto}h3{font-size:19px}}
+@media(max-width:600px){header a{font-size:12px}.intro p{font-size:14px;line-height:1.4}h1{font-size:30px}h3{font-size:16px}.pair{gap:7px}aside{border-radius:9px;box-shadow:1px 2px}aside p{font-size:14px;line-height:1.35;margin:9px;overflow-wrap:anywhere}.stamp{font-size:11px}nav{margin:10px 0}.phase{font-size:15px;margin:14px auto 0}footer{display:grid;grid-template-columns:1fr 1fr 1fr;padding:4px 0 16px;gap:5px}footer input{grid-column:1/-1;grid-row:1}footer #prev,#next,.play{min-width:0;padding:10px 4px;font-size:13px}svg text{font-size:25px}svg .big{font-size:35px}}
+
+html{scroll-padding-top:68px}main{max-width:1110px;width:92%}nav{position:sticky;top:0;z-index:5;background:#fff9eb;padding:8px 0;margin:0;border-bottom:1px solid #20231f44}nav a{text-decoration:none;font:bold 14px Arial;padding:9px 3px;border-radius:7px;text-align:center;flex:1}nav a.active,nav a:hover{background:var(--ink);color:white}
+h1{font-size:clamp(46px,5.1vw,72px);margin:20px 0}h2{font:bold clamp(29px,4vw,49px)/1.07 Georgia;letter-spacing:-.045em;margin:13px 0}article{grid-template-columns:44% 50%;min-height:0;padding:52px 0;gap:5%}article p{max-width:47ch}.story{font-size:18px}.story small{display:block;margin-top:15px;font-size:14px;color:#58594f}.story a{font-weight:bold}.lab{min-width:0}.tools{display:flex;align-items:center;gap:10px;justify-content:center}.tools input{max-width:70%}.controls{min-height:0;padding:15px}.controls .hint{margin:9px auto 0;font-size:15px}.chapter{padding:36px 0 26px;border-top:2px solid}.intro{margin:0 auto 22px}.intro p{max-width:70ch}.phase{margin-top:17px;font-size:18px}.pair aside{margin:0;min-width:0}.pair *{animation:none!important}footer{display:flex;max-width:780px;margin:auto;padding:10px 0}footer input{width:auto;flex:1}.play{background:var(--gold);min-width:94px}.read{font-size:13px;color:#525448;display:block;text-align:center}.chapter article{border-top:1px dashed #928e7e;margin-top:28px;padding:28px 4%;grid-template-columns:45% 48%}.chapter article:nth-child(even) .lab{order:-1}.chapter article:nth-child(even){grid-template-columns:48% 45%}.chapter article h2{font-size:clamp(29px,3vw,39px)}
+.term{display:inline;padding:0;border:0;border-radius:0;border-bottom:1.6px dotted #137567;color:#125f55;font:inherit;line-height:1.15;vertical-align:baseline}.term:hover,.term:focus,.term[aria-expanded=true]{transform:none;background:#ffe49b;color:#20231f}#def{position:fixed;width:min(318px,92vw);z-index:20;padding:15px 17px;border:2px solid var(--ink);border-radius:12px;background:#fffef7;box-shadow:3px 4px;font:16px/1.45 Arial;max-height:45vh;overflow:auto}#def b{display:block;font:bold 20px Georgia;margin-bottom:5px}.extra{max-width:68ch;margin:24px auto 4px;padding:0 0 0 18px;border-left:4px solid var(--gold)}.extra b{font:bold 23px Georgia;display:block;margin-bottom:6px}header div{display:flex;align-items:center;gap:15px}
+@media(max-width:830px){nav a{font-size:0}nav a::before{content:attr(data-n);font-size:15px}nav a:first-child::before{content:'↑'}article,.chapter article,.chapter article:nth-child(even){display:block;padding:26px 0}.lab{margin:18px auto 0;max-width:500px}article p{max-width:none}.story{font-size:16px}.chapter{padding:26px 0}.intro p{font-size:16px}header div{gap:6px}#motion{font-size:12px}h1{font-size:clamp(37px,8vw,54px)}}
+@media(max-width:480px){header a{display:none}main{width:94%}.phase{font-size:16px}.tools{flex-wrap:wrap}.controls{padding:12px 6px}.controls button{font-size:13px}.pair p{font-size:14px}.pair h3{font-size:15px;padding:8px 1px}.lab svg text{font-size:20px}.stamp{letter-spacing:.5px}#motion{font-size:11px}.extra{font-size:16px}.play{min-width:82px}}
 </style>
-<main class="off">
+<main id="start">
 <header><b class="logo"><svg style="width:42px" viewBox="0 0 50 50"><path d="M25 2 31 12 43 7 39 20 49 25 38 31 42 43 30 39 25 49 19 38 7 43 11 31 1 25 12 19 7 7 19 12Z" fill="#ffcd51" stroke="#20231f" stroke-width="2"/><path d="M21 19v5m8-5v5m-10 5q6 7 12 0" fill="none" stroke="#20231f" stroke-linecap="round" stroke-width="3"/></svg>Prime Time</b>
-<a href="https://varun-das.vercel.app/#projects">Varun Das ↗</a></header>
-<nav aria-label="Comparison steps"></nav>
-<section id="intro" aria-live="polite"><span class="stamp"></span><h1></h1><p></p></section>
-<div id="pair"><aside><h2>Alpöge &amp; Claude</h2><div class="scene" aria-hidden="true"></div><p></p></aside>
-<aside><h2>OpenAI</h2><div class="scene" aria-hidden="true"></div><p></p></aside></div>
-<div id="phase"></div>
-<footer><button id="prev">← Back</button><button id="play"></button><input type="range" min="0" max="1000" value="0" aria-label="Scrub both animations"><button id="next">Next →</button></footer>
-<details><summary>Behind the pictures · guide references</summary>
-<p id="refs"></p>
+<div><button id="motion"></button><a href="https://varun-das.vercel.app/#projects">Varun Das ↗</a>
+</div></header>
+<nav aria-label="Jump to a chapter"><a href="#start" aria-label="Introduction">Start</a></nav>
+<div id="book"></div>
+<details><summary>About the guides and their scope</summary>
 <p>The animation compares the two arguments for the ordinary Riemann hypothesis (RH). It pairs steps by their job, even when the guides present them in a different order. The waves, stacks and digit game are illustrations. The guides use different weighted prime sums, and the diagrams omit technical estimates.</p>
 <p>Sources: <cite>The Alpöge–Claude proof of the Riemann hypothesis explained for the Riemann zeta function</cite> (November 2026 draft) and <cite>A guide to reading the OpenAI proof of the Riemann Hypothesis</cite> (v1.1, December 2026). The comparison on pp. 5–6 of the second guide uses a shortened version of the first argument. The first draft relies on the Lean development for parts of its main inequality.</p>
-<p>The guides also describe different extensions. Alpöge–Claude treats Dirichlet L-functions. OpenAI treats Dedekind zeta functions of number fields, which covers the Dirichlet case too.</p></details></main>
+<p>The guides also describe different extensions. Alpöge–Claude treats Dirichlet L-functions. OpenAI treats Dedekind zeta functions of number fields, which covers the Dirichlet case too.</p></details>
+<a href="#start">↑ Back to the beginning</a><br><br></main>
+<div id="def" role="tooltip" hidden></div>
 <script>
 const $=q=>document.querySelector(q),ink='#20231f',orange='#ff6843',gold='#ffcd51',mint='#76ceb3',paper='#fff9eb';
 const text=(x,y,t,c='')=>'<text x="'+x+'" y="'+y+'" class="'+c+'">'+t+'</text>',path=(d,fill='none',w=3)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+ink+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"/>',group=(x,y,v,s=1)=>'<g transform="translate('+x+' '+y+') scale('+s+')">'+v+'</g>',box=(x,y,w,h,c,r=10)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" stroke="'+ink+'" stroke-width="3" fill="'+c+'"/>',circle=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="'+ink+'" stroke-width="3"/>';
@@ -53,7 +57,7 @@ const steps=[
 'The same limit applies here. But ordinary factor counts round down, and those errors can hide the tiny excess. Both teams need a more precise version of this trick.',
 'The product grows as each new prime arrives.','210 exceeds 200. No positive integer fits.','§§I.2–I.3','pp. 1–2, 7'],
 ['Prime rules','Different arithmetic','Where do the factors come from?','Both teams want a smooth contribution close to 1/p from a prime p. This is where their mathematical tools part ways.',
-'For certain primes, called inert primes, the geometry of an elliptic curve forces derivatives of theta functions to pick up prime factors at a predictable rate.',
+'The team uses an elliptic curve with complex multiplication. At certain primes called inert primes, derivatives of theta functions pick up prime factors at a predictable rate.',
 'For every prime p, Fermat’s rule says p divides xᵖ − x for whole numbers x. Dwork’s power series turns that rule into a precise rate.',
 'Watch the corrections to 1/p.','One rate sits just above 1/p, the other just below.','§§I.3–I.4','pp. 5–6, 13'],
 ['Amplify','Same goal, different mechanisms','Make a tiny excess matter','The expected contribution already uses almost all the available room. Multiply the tiny excess enough times and it becomes impossible to hide.',
@@ -62,7 +66,7 @@ const steps=[
 'Each yellow piece stands for a small excess.','The excess grows with m on both sides.','§§I.4–I.7','pp. 1–2, 9, 14'],
 ['Limit','Different contradictions','Build what should be impossible','Extra primes would impose a strict limit. Each proof independently builds an object that breaks its own limit.',
 'The required factors would leave too little room for independent vectors. A separate estimate shows the images of many maps actually fill nearly the whole space.',
-'Too many primes would cap the extra information a tensor could carry. Putting a shuffle rule and its reordered digits on opposite sides lets the construction exceed any fixed cap.',
+'A generalized rank measures how much information the tensor adds. Too many primes would cap that gain. Putting a shuffle rule and its reordered digits on opposite sides lets the construction exceed any fixed cap.',
 'First, assume the prime excess limits what can fit.','The constructions break those limits. The assumed excess must go.','§§I.5, I.7','pp. 2, 14–16'],
 ['Why ½','Same threshold, different reasons','Why does ½ matter?','At scale X, the square root is the turning point. The two proofs reach it through different calculations. Try X = 100 as a small example.',
 'More lifts reduce one cost, X/m, but increase another, m. At m = √X they match. The total error stays near the square-root scale.',
@@ -73,9 +77,8 @@ const steps=[
 'The tensor construction rules out the excess in selected intervals. An off-line zero would force just such an excess.',
 'Right-hand escapes are impossible. Symmetry rules out the left too.','Both routes lead to RH. The elegance lies in how far one simple factor rule can go.','§§I.0–I.1, I.8','pp. 1–2, 5–6']
 ];
-let index=0,t=0,playing=false,last=0;
 const clamp=x=>Math.min(1,Math.max(0,x)),arr=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function frame(right,t){
+function frame(index,right,t){
 const c=right?orange:mint, u=clamp((t-.12)/.76),a=u*u*(3-2*u),caption=s=>text(210,214,s),face=(x,y,s)=>pal(x,y+3*Math.sin(6*Math.PI*t),c,s,true);
 switch(index){
 case 0:case 7:{
@@ -99,22 +102,152 @@ case 6:{
 let m=2+Math.round(a*(right?7:8)),v=right?[m*m/100,1]:[100/m,m];
 return arr(2,i=>text(79,67+i*81,right?['m²/X','limit'][i]:['X/m','m'][i])+box(135,38+i*81,v[i]*(right?174:4.1),36,i?gold:c,4)+text(369,66+i*81,+v[i].toFixed(2)))+caption('m = '+m)}
 }}
-function render(){
-document.querySelectorAll('.scene').forEach((el,i)=>el.innerHTML='<svg viewBox="0 0 420 230">'+frame(i,t)+'</svg>');
-$('input').value=Math.round(t*1000);$('#phase').textContent=steps[index][t>.76?7:6];$('#play').textContent=playing?'Ⅱ Pause':t>=1?'↻ Replay':'▶ Play';
+
+function mountLab(host,id){
+const $=q=>host.querySelector(q)
+function draw(v,label){$('.art').innerHTML='<svg viewBox="0 0 560 350" role="img" aria-label="'+label+'">'+v+'</svg>'}
+function tools(markup){$('.tools').innerHTML=markup}
+function hint(t){$('.hint').innerHTML=t}
+function slider(min,max,value,label,fn){tools('<input aria-label="'+label+'" type="range" min="'+min+'" max="'+max+'" value="'+value+'"><output></output>');let el=$('input');el.oninput=()=>fn(+el.value);el.oninput()}
+function choices(options,fn){tools(options.map(t=>'<button>'+t+'</button>').join(''));let btns=[...host.querySelectorAll('.tools button')];btns.forEach((b,i)=>b.onclick=()=>{btns.forEach(k=>k.setAttribute('aria-pressed',k===b));fn(i)});btns[0].click()}
+const scenes=[
+()=>slider(50,80,72,'Horizontal position of the zero',v=>{
+let x=40+4.8*v; $('output').textContent='β = '+(v/100).toFixed(2);
+draw(path('M40 292H520M280 45V292M40 286v12M520 286v12')+text(280,30,'critical line')+text(40,322,'0')+text(280,328,'½','big')+text(520,322,'1')+[75,120,222,265].map(y=>circle(280,y,11,mint)).join('')+
+(v>60?path('M265 169H'+(x-61)+'M290 151h'+(x-353)+'M303 185h'+(x-365),'none',2)+circle(280,169,8,paper):'')+
+group(130,104,'<g transform="rotate(-8)">'+box(-81,-28,162,49,gold,22)+text(0,3,'ζ(s) = 0')+'</g>'+path('M12 37Q41 94 119 69M103 61l16 8-10 14','none',2))+
+pal(x,164,orange,.91,v>50)+(v>55?path('M461 94l11 -23M473 105l25 -12M480 120l20 1'):''),'A hypothetical zero at '+v/100+' with the other zeros on the half line');
+hint(v===50?'Back in line! Slide right to test a hypothetical escape.':'Slide the orange zero back to ½, or let it run farther.')}),
+()=>choices(['On the line','Off the line'],i=>{
+let amp=i?84:27,points=Array.from({length:461},(_,j)=>[50+j,186-Math.sin(j/22)*(amp*(.44+j/750))]);
+draw(box(50,149,460,74,'#b4e8d7',0)+path('M50 186H510','none',1)+path('M'+points.join(' L'),'none',4)+text(280,293,'green = reference band')+text(280,328,'larger scales →')+pal(120,67,i?orange:mint,.55)+text(335,73,i?'A peak breaks through!':'Small fluctuations')+(i?path('M335 83q20 0 26 19m-11 -6 11 6 7 -11')+circle(361,186-amp*(.44+311/750),6,orange):''),'Illustrative oscillations around the expected count');hint('A sketch of the effect, not measured prime counts.')}),
+()=>choices(['2 × 3 × 5','Add × 7'],i=>{
+let n=i?210:30;
+draw(text(280,50,'Minimum possible number')+[2,3,5,7].slice(0,3+i).map((p,j)=>group(280+(j-1-i*.5)*106,122,box(-34,-34,68,68,j===3?orange:gold)+text(0,13,p,'big')+(j<2+i?text(53,8,'×'):''))).join('')+box(55,210,450,44,paper)+box(55,210,n*2,44,i?orange:mint)+path('M455 194V268')+text(455,186,'200')+text(280,301,i?'210 > 200 !':'30 ≤ 200','big'),'Product '+n+' compared with limit 200');hint(i?'Impossible! Even the smallest multiple is 10 too big.':'30 fits. So do 60, 90, 120, 150 and 180.')}),
+()=>slider(1,6,2,'Number of lifts',m=>{
+$('output').textContent=m+(m===1?' lift':' lifts');draw(text(280,42,'Divisibility collected')+Array.from({length:m},(_,j)=>group(58,271-j*36,box(0,0,232,34,j===5?orange:gold,6)+text(116,23,'+ prime factors'))).join('')+path('M35 125H516')+text(414,112,'size limit')+pal(410,214,m===6?orange:mint,.84)+text(280,335,'toy model · excess primes assumed'),'A growing stack of '+m+' layers against a fixed illustrative limit');hint(m===6?'Too much divisibility for the available size. The assumption fails.':'Add lifts to see a tiny mismatch accumulate. Real size costs grow too.')}),
+()=>choices(['Copy digits','Shuffle digits'],i=>{
+let row=(a,y,c)=>a.map((k,j)=>group(118+j*81,y,'<g class="shuffle" style="--shift:'+((k-1-j)*81)+'px">'+box(-30,-31,60,62,c)+text(0,13,k,'big')+'</g>')).join('');
+draw(text(280,38,'Original digits')+row([2,5,1,4,3],88,paper)+[0,1,2,3,4].map((j)=>path('M'+(118+j*81)+' 125 L'+(118+(i?[2,4,0,1,3][j]:j)*81)+' 193','none',2)).join('')+row(i?[1,4,2,3,5]:[2,5,1,4,3],230,i?gold:mint)+pal(89,300,orange,.43)+text(321,309,i?'Which order was chosen?':'A predictable copy.'),'Two rows of digits with their correspondence');hint(i?'The choice of order can carry information. The proof separates the shuffle rule from the result.':'Copying adds nothing new. Try choosing a different order.')}),
+()=>slider(50,80,60,'Hypothetical real part beta',v=>{
+let b=v/100; $('output').textContent='β = '+b.toFixed(2);
+draw(text(280,40,'Xᵝ compared with √X')+[2,6,12].map((k,j)=>{let r=10**(k*(b-.5));return group(0,79+j*80,text(75,21,'X = 10'+['²','⁶','¹²'][j])+box(137,0,66+Math.log10(r)*63,31,v===50?mint:orange,5)+text(464,22,(r>=100?Math.round(r):+r.toFixed(2))+'×'))}).join('')+path('M203 62V293')+text(203,320,'1×')+text(410,320,'log scale'),'Ratios of a power to the square root for increasing X');hint(v===50?'At ½ the powers match exactly.':'Even at 0.51, the ratio eventually exceeds any fixed number.')}),
+()=>choices(['Claude','OpenAI'],i=>{draw(text(280,40,'Too many primes?')+path('M280 57v30m-9 -9 9 9 9 -9')+box(68,101,424,120,i?gold:mint,24)+pal(150,153,i?orange:gold,.66)+text(351,149,i?'Remainder rules':'Theta lifts')+text(351,184,i?'Tensor information':'Lattice size')+path('M280 227v30m-9 -9 9 9 9 -9')+text(280,298,'Contradiction!','big'),'Summary of the selected route');hint(i?'The tensor gains more information than the upper bound allows.':'Required divisibility exceeds what the size bounds allow.')})
+];
+
+scenes[id]()
 }
-function tick(now){if(playing){t=Math.min(1,t+Math.min(100,now-last)/5600);if(t>=1)playing=false;render()}last=now;requestAnimationFrame(tick)}
-function go(i){
-index=i;let [name,status,title,desc,l,r,,,leftRef,rightRef]=steps[i];
-$('.stamp').textContent=(i+1)+' / 8 · '+status;$('h1').textContent=title;$('#intro p').textContent=desc;
-document.querySelectorAll('aside p').forEach((p,j)=>p.textContent=j?r:l);
-document.querySelectorAll('nav button').forEach((e,j)=>e.setAttribute('aria-current',j===i));
-$('#refs').textContent='For this step, see Alpöge–Claude '+leftRef+' and the OpenAI guide '+rightRef+'.';
-$('#prev').disabled=i===0;$('#next').textContent=i===7?'Restart ↻':'Next →';t=reduce?1:0;playing=!reduce;render()
+const dictionary={
+'primes':'Whole numbers greater than 1 that divide evenly only by 1 and themselves. The first five are 2, 3, 5, 7 and 11.',
+'weighted prime count':'A sum in which each prime contributes a chosen amount instead of a single tally mark. Weights can emphasize one range of primes over another.',
+'generalized rank':'A measurement of how much independent information a table carries, taking account of how the information is arranged.',
+'number fields':'Number systems made by adding algebraic numbers to the rational numbers. One example adds the square root of 2 and all combinations a + b√2 with rational a and b.',
+
+'zero':'An input where a function gives 0. For example, 3 is a zero of f(x) = x − 3.',
+'nontrivial zeros':'The zeros inside the strip where the real part is between 0 and 1. The familiar zeros at −2, −4, −6 and so on lie outside this strip.',
+'zeta function':'A function that connects whole numbers and primes. At s = 2 it adds 1 + 1/4 + 1/9 + 1/16 + … . Mathematicians extend it beyond the region where this sum converges.',
+'critical line':'The vertical line in the complex plane where the horizontal coordinate, called the real part, equals ½.',
+'β':'The Greek letter beta. Here it tells us how far to the right the zero lies. The height of the zero affects the rhythm of its wave.',
+'symmetry':'For the zeta function, a nontrivial zero at horizontal position β has a partner at 1 − β at the same height. For example, 0.3 pairs with 0.7.',
+'prime powers':'A prime multiplied by itself one or more times. For 3, the list starts with 3, 9, 27 and 81.',
+'prime factors':'Prime numbers that divide a whole number exactly. The distinct prime factors of 12 are 2 and 3, since 12 = 2 × 2 × 3.',
+'prime':'A whole number greater than 1 with exactly two positive divisors, 1 and itself. Examples include 2, 3, 5 and 7.',
+'weights':'How much each item contributes to a count. If one item counts for 1 and a second for ½, their weighted total is 1½.',
+'smoothed count':'A count with weights that change gradually. This keeps one item passing a sharp cutoff from having an outsized effect.',
+'intervals':'Stretches of the number line. The interval from 10 to 20 contains the primes 11, 13, 17 and 19.',
+'excess':'The amount by which a count exceeds its predicted main term. The difficulty is proving how large this difference can be.',
+'divisibility':'A way of asking which factors fit into a number with no remainder, and how often. For instance, 8 is divisible by 2 three times.',
+'elliptic curve':'A special curve, often written y² = x³ + ax + b, whose points can be added by a geometric rule. Here the curves have extra symmetries called complex multiplication.',
+'complex multiplication':'Extra operations on an elliptic curve beyond adding a point to itself repeatedly. They connect the geometry of the curve to arithmetic in a quadratic field.',
+'inert primes':'Primes that stay prime in the larger number system chosen for the construction. For example, 3 stays prime among numbers a + bi with integer a and b, but 5 splits as (2 + i)(2 − i).',
+'derivatives':'Measurements of how a function changes. Taking derivatives repeatedly reveals coefficients that can have predictable prime factors.',
+'theta functions':'Functions built from special infinite sums. They encode patterns in lattices and here connect elliptic curves to divisibility.',
+'Fermat’s rule':'For every prime p and integer x, xᵖ − x is divisible by p. For example, 3⁵ − 3 = 240, which is divisible by 5.',
+'Dwork’s power series':'An infinite series that packages a remainder rule into estimates of how much divisibility can be detected at each prime.',
+'theta lift':'A transformation using theta functions to carry information from one space of functions to another. A chain lets the proof collect the same kind of divisibility many times.',
+'lattices':'Regular grids of points made by adding integer multiples of a set of independent directions. The proof compares how much space these grids occupy.',
+'vectors':'Objects you can add and scale, like arrows. Independent vectors each provide a direction that cannot be built from the others.',
+'tensor':'A table that can have many indices. A spreadsheet uses row and column. Add a layer for each day and you have a three-index example.',
+'multiplicity':'How many times a condition is counted. Larger multiplicity makes each prime contribute more to the estimate.',
+'amplification':'Making a small effect easier to detect by multiplying its contribution. The trick is keeping the errors from growing just as fast.',
+'square root':'The nonnegative number that multiplies by itself to give the original number. For example, √100 = 10.',
+'contradiction':'Assume something, then derive two facts that cannot both hold. If every step is valid, the starting assumption must be false.',
+'Dirichlet L-functions':'Relatives of the zeta function that help describe primes in arithmetic progressions, such as 1, 5, 9, 13, … .',
+'Dedekind zeta functions':'Zeta functions for number fields, larger systems of numbers with their own version of prime factorization. The ordinary zeta function is the case of the rational numbers.'
+};
+const words=Object.keys(dictionary).sort((a,b)=>b.length-a.length);
+const pattern=new RegExp('(?<![a-zA-Z])('+words.join('|')+')(?![a-zA-Z])','gi');
+function explain(s){return s.replace(pattern,w=>'<button type="button" class="term" aria-expanded="false">'+w+'</button>')}
+const experiments=[
+['The Riemann hypothesis','What if a zero <em>went rogue?</em>','Picture a map with a dot wherever the zeta function gives zero. The Riemann hypothesis says every one of its nontrivial zeros sits on the same vertical line, the critical line at ½.','Drag the orange zero away from the line. Then follow two arguments that use the primes to show why it can’t stay there.'],
+['Try the prediction','How big is too big?','Primes can clump together even when the hypothesis holds. The question is how large the fluctuations can get as we look at bigger numbers.','Switch between the two pictures. The green band is an illustrative reference. A single spike on a real chart would never settle RH. The argument needs a pattern at arbitrarily large scales.'],
+['Try the factor test','Does 7 fit too?','Find a positive number no bigger than 200 that is divisible by 2, 3 and 5. There are six choices. Now demand that it also be divisible by 7.','Notice how little you need to know. You can rule out every candidate without first finding the mysterious number.'],
+['Claude’s experiment','Stack the clues','Imagine each theta lift adding one layer of required divisibility. If the layers rise above the total size allowed, the object cannot satisfy both conditions.','Try six lifts. The cartoon holds the ceiling still. The real argument has to track changing costs and prove that enough independent vectors survive.'],
+['OpenAI’s experiment','Hide a message in a shuffle','Copying a known list tells you nothing new. Choosing the order of five distinct digits gives you 5 × 4 × 3 × 2 × 1 = 120 possible messages.','Watch where each digit goes. The proof keeps track of who has access to the shuffle rule and who sees the result. A fixed shuffle that everyone already knows would add no information.'],
+['Try the threshold','Even 0.51 matters','Think of X as the size of the numbers under study. Compare the size of a ripple Xᵝ with √X. Their ratio is X raised to the power β − ½.','At β = 0.51 the ratio grows slowly. It takes X = 10¹⁰⁰ to reach ten times the square-root scale. The argument can wait that long because it deals with arbitrarily large X.'],
+['The takeaway','Where’s the elegance?','For Alpöge and Claude, the surprise is finding just the right prime factors in the geometry of curves. For OpenAI, a rule about remainders becomes a limit on information.','Switch between the routes. Both get an extraordinary amount of mileage out of a simple observation about how big a number must be to contain its factors.']
+];
+const notes=[
+['How can a zero say anything about primes?','At input 2, adding 1/n² over all positive integers gives the same answer as multiplying 1/(1 − 1/p²) over all primes p. Expand the product and each integer appears once, thanks to unique prime factorization. This link lets formulas for prime counts involve the zeros of the zeta function.'],
+null,
+['Why the familiar trick runs out of steam','Among the numbers from 1 to 20 there are two multiples of 7. Dividing 20 by 7 gives about 2.86, so the exact count loses a fraction when we round down. Across many primes, those small differences can swamp the ripple. Both proofs need much finer control.'],
+['Try the prime 3','Suppose 3 is inert in the number system associated with the curve. The rate on the left is 3/(9 − 1) = 0.375. On the right it is (3 − 1)/9 ≈ 0.222. These are rates per unit of different constructions. What matters is that, for large primes, both approach 1/p in relative terms.'],
+null,null,null,
+['What does “extended” mean?','The comparison above follows the ordinary zeta function. The Alpöge–Claude guide also describes the result for Dirichlet L-functions. The OpenAI guide describes the extended Riemann hypothesis (ERH) for Dedekind zeta functions of number fields. This includes the ordinary and Dirichlet cases.']
+];
+const labIds=[null,1,2,null,3,4,5,6];
+function experiment(id){
+ const [label,title,p,q]=experiments[id];
+ return '<article><div class="story"><span class="stamp">'+label+'</span><h'+(id?2:1)+'>'+title+'</h'+(id?2:1)+'><p>'+explain(p)+'</p><p>'+explain(q)+'</p>'+(id?'':'<a href="#zero">Compare both arguments ↓</a><small>Hover, focus or tap a dotted term for its meaning.</small>')+'</div><aside class="lab" data-id="'+id+'"><div class="art"></div><div class="controls"><div class="tools"></div><div class="hint" aria-live="polite"></div></div></aside></article>'
 }
-$('nav').innerHTML=steps.map(([name],i)=>'<button data-index="'+(i+1)+'" aria-label="'+name+'" onclick="go('+i+')">'+name+'</button>').join('');
-$('input').oninput=e=>{playing=false;t=e.target.value/1000;render()};
-$('#play').onclick=()=>{if(t>=1)t=0;playing=!playing;render()};$('#prev').onclick=()=>go(index-1);$('#next').onclick=()=>go((index+1)%8);
-document.onkeydown=e=>{if(e.target.tagName==='INPUT'||e.altKey||e.ctrlKey)return;if(e.key==='ArrowRight'&&index<7)go(index+1);if(e.key==='ArrowLeft'&&index)go(index-1)};
-go(0);requestAnimationFrame(tick)
+const ids=['zero','ripples','factors','rules','amplify','limit','half','finish'];
+$('nav').innerHTML+=steps.map(([name],i)=>'<a data-n="'+(i+1)+'" href="#'+ids[i]+'" aria-label="'+name+'">'+name+'</a>').join('');
+$('#book').innerHTML=experiment(0)+steps.map(([name,status,title,desc,l,r,,,refA,refB],i)=>
+ '<section id="'+ids[i]+'" class="chapter"><div class="intro"><span class="stamp">'+(i+1)+' / 8 · '+status+'</span><h2>'+title+'</h2><p>'+explain(desc)+'</p></div><div class="pair">'+[l,r].map((v,j)=>'<aside><h3>'+(j?'OpenAI':'Alpöge &amp; Claude')+'</h3><div class="scene" aria-hidden="true"></div><p>'+explain(v)+'</p></aside>').join('')+'</div><div class="phase"></div><footer><button class="play"></button><input type="range" min="0" max="1000" aria-label="Compare both animations for '+name+'"></footer><small class="read">Alpöge–Claude '+refA+' · OpenAI '+refB+'</small>'+(notes[i]?'<div class="extra"><b>'+notes[i][0]+'</b>'+explain(notes[i][1])+'</div>':'')+(labIds[i]?experiment(labIds[i]):'')+'</section>').join('');
+document.querySelectorAll('.lab').forEach(el=>mountLab(el,+el.dataset.id));
+let paused=reduce;
+const players=Array.from(document.querySelectorAll('.chapter'),(section,i)=>{
+ const pair=section.querySelector('.pair'),scenes=pair.querySelectorAll('.scene'),phase=section.querySelector('.phase'),slider=section.querySelector('footer input'),play=section.querySelector('.play');
+ let t=reduce?1:0,started=false,running=false,raf,last;
+ function render(){
+  scenes.forEach((e,j)=>e.innerHTML='<svg viewBox="0 0 420 230">'+frame(i,j,t)+'</svg>');
+  phase.textContent=steps[i][t>.76?7:6];slider.value=Math.round(t*1000);
+  play.textContent=running?'Ⅱ Pause':t>=1?'↻ Replay':'▶ Play'
+ }
+ function tick(now){t=Math.min(1,t+Math.min(100,now-last)/5600);last=now;running=t<1;render();if(running)raf=requestAnimationFrame(tick)}
+ function set(on){cancelAnimationFrame(raf);running=on;if(on){started=true;if(t>=1)t=0;last=performance.now();raf=requestAnimationFrame(tick)}render()}
+ slider.oninput=()=>{started=true;t=slider.value/1000;set(false)};
+ play.onclick=()=>set(!running);
+ let visible=false;
+ new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible&&!started&&!paused&&t<1)set(true);if(!visible&&running){set(false);started=false}},{threshold:.38}).observe(pair);
+ render();return {section,pause(){if(running){set(false);started=false}},resume(){if(visible&&!started&&t<1)set(true)}}
+});
+function motion(){document.body.classList.toggle('off',paused);$('#motion').textContent=paused?'▶ Auto motion':'Ⅱ Pause motion';players.forEach(p=>paused?p.pause():p.resume())}
+$('#motion').onclick=()=>{paused=!paused;motion()};motion()
+const links=document.querySelectorAll('nav a');
+function mark(){let active=players.filter(p=>p.section.getBoundingClientRect().top<innerHeight*.32).length;links.forEach((el,j)=>el.classList.toggle('active',j===active))}
+addEventListener('scroll',mark,{passive:true});mark();
+const tip=$('#def');let current,pinned=false,timer;
+function hide(){clearTimeout(timer);if(current){current.removeAttribute('aria-describedby');current.setAttribute('aria-expanded','false')}tip.hidden=true;current=null;pinned=false}
+function show(el){
+ if(el===current){clearTimeout(timer);return}
+ hide();current=el;const word=words.find(k=>k.toLowerCase()===el.textContent.toLowerCase());
+ tip.innerHTML='<b>'+word+'</b>'+dictionary[word];tip.hidden=false;
+ el.setAttribute('aria-describedby','def');el.setAttribute('aria-expanded','true');
+ const r=el.getBoundingClientRect(),h=tip.offsetHeight;
+ tip.style.left=Math.max(9,Math.min(innerWidth-tip.offsetWidth-10,r.left+r.width/2-tip.offsetWidth/2))+'px';
+ tip.style.top=(r.bottom+h+14<innerHeight?r.bottom+8:Math.max(8,r.top-h-9))+'px'
+}
+function delay(){if(!pinned)timer=setTimeout(hide,180)}
+document.querySelectorAll('.term').forEach(el=>{
+ el.onpointerenter=e=>{if(e.pointerType==='mouse'&&!pinned)show(el)};
+ el.onpointerleave=delay;
+ el.onfocus=()=>show(el);
+ el.onblur=()=>{if(current===el)hide()};
+ el.onclick=()=>{if(current===el&&pinned)hide();else{show(el);pinned=true}}
+});
+tip.onpointerenter=()=>clearTimeout(timer);tip.onpointerleave=delay;
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.term,#def'))hide()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+addEventListener('resize',hide);addEventListener('scroll',()=>{if(current&&current.matches(':focus-visible')&&current.getBoundingClientRect().top>55&&current.getBoundingClientRect().bottom<innerHeight){const el=current;hide();show(el)}else hide()},{passive:true});
 </script></html>
