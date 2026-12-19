@@ -16,6 +16,14 @@ interface Project {
 
 const PROJECTS: Project[] = [
     {
+        id: 'prime-time',
+        title: 'Prime Time',
+        description: 'Explore two routes to the Riemann hypothesis with synchronized animations and a mischievous runaway zero.',
+        image: '/projects/prime-time.png',
+        liveUrl: '/prime-time.html',
+        tags: ['Math', 'Animation', 'Interactive'],
+    },
+    {
         id: 'india-budget-explorer',
         title: 'India Budget Explorer',
         description: 'Interactive visualization of India\'s Union Budget with AI-powered insights and comparative analysis across years.',
