@@ -17,8 +17,8 @@ interface Project {
 const PROJECTS: Project[] = [
     {
         id: 'prime-time',
-        title: 'Prime Time',
-        description: 'Explore two routes to the Riemann hypothesis with synchronized animations and a mischievous runaway zero.',
+        title: 'Two Roads to ½',
+        description: 'Where do the Alpöge–Claude and OpenAI proofs of the Riemann hypothesis part ways? Follow both arguments side by side.',
         image: '/projects/prime-time.png',
         liveUrl: '/prime-time.html',
         tags: ['Math', 'Animation', 'Interactive'],

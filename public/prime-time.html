@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prime Time — The Riemann hypothesis side by side</title>
+<title>Two roads to ½ | The Riemann hypothesis</title>
 <style>
 *{box-sizing:border-box}body{--ink:#20231f;--red:#d43f20;--mint:#a5dfcb;--gold:#ffcd51;background:#fff9eb;color:var(--ink);margin:0;font:17px/1.52 Arial,sans-serif}main{width:min(1160px,91%);margin:auto}header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:23px 0;border-bottom:2px solid}b.logo{display:flex;align-items:center;gap:10px;font:bold 29px Georgia;letter-spacing:-1.6px}button,summary{cursor:pointer;color:inherit}button{background:transparent;font:bold 15px Arial;border:1.6px solid;border-radius:50px;padding:12px 19px;transition:.18s}button:hover{transform:translateY(-2px);background:#ffe6ad}button:active{transform:translateY(1px)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #168879;outline-offset:4px}button:disabled{opacity:.35;cursor:default;transform:none;background:none}#motion{font: bold 13px monospace;padding:9px 13px}article{display:grid;grid-template-columns:41% 53%;justify-content:space-between;align-items:center;padding:clamp(32px,6vh,74px) 0;min-height: min(72vh,750px)}h1{font: bold clamp(48px,5.4vw,78px)/1 Georgia;letter-spacing:-.06em;margin:21px 0 25px}em{color:var(--red);white-space:nowrap}p{margin:0 0 14px}#copy{font-size:clamp(17px,1.4vw,20px);max-width:43ch}.tag,.small,summary{font: bold 13px/1.5 'Courier New',monospace;letter-spacing:1.2px;text-transform:uppercase}.tag{display:flex;gap:10px;align-items:center}.tag b{background:var(--gold);border:1.6px solid;padding:2px 9px;border-radius:6px}aside{border:2px solid;border-radius:23px;overflow:hidden;box-shadow:5px 5px;background:#fffdf6}.art{background-color:#e3f3eb;background-image:linear-gradient(#45816620 1px,transparent 1px),linear-gradient(90deg,#45816620 1px,transparent 1px);background-size:25px 25px}svg{display:block;width:100%;overflow:hidden}svg text{fill:var(--ink);font:bold 19px monospace;text-anchor:middle}svg .big{font:bold 40px Georgia}.controls{border-top:2px solid;padding:18px 24px;min-height:105px;text-align:center}.controls button{padding:10px 18px;background:var(--gold);box-shadow:2px 2px}.controls button[aria-pressed=false]{background:#fff9eb}.hint{font-size:15px;margin:9px 0 0;line-height:1.35}.row{justify-content:center;flex-wrap:wrap}input{accent-color:#d43f20;width:65%;cursor:grab}output{font:bold 18px monospace}footer{border-top:2px solid;padding:21px 0}#next{background:var(--ink);color:white;border-color:var(--ink);padding:15px 24px}nav{gap:5px}nav button{border:0;padding:9px 12px;border-radius:9px;font-size:14px}nav button[aria-current=true]{background:var(--mint)}details{margin:8px 0 32px;color:#54564e;max-width:850px;font-size:15px}summary{margin-bottom:12px;font-size:12px}a{color:inherit}.bob{animation:bob 1.75s ease-in-out infinite}.pop{animation:pop .45s ease-out}.blink{transform-origin:0 -10px;animation:blink 4s infinite}.run{animation:bob .38s alternate infinite}.off *{animation:none!important;transition:none!important}@keyframes bob{50%{transform:translateY(-6px) rotate(-2deg)}}@keyframes blink{47%,53%{transform:scaleY(1)}50%{transform:scaleY(.06)}}@keyframes pop{from{opacity:.3;transform:translateY(12px)}}
 @media(max-width:1020px){nav button{font-size:0;padding:7px;background:#ded9cb;border-radius:50%}nav button[aria-current=true]{background:var(--red)}article{grid-template-columns:43% 53%}.controls{padding:14px 10px}}
@@ -19,67 +19,130 @@ h1{font-size:clamp(46px,5.1vw,72px);margin:20px 0}h2{font:bold clamp(29px,4vw,49
 .term{display:inline;padding:0;border:0;border-radius:0;border-bottom:1.6px dotted #137567;color:#125f55;font:inherit;line-height:1.15;vertical-align:baseline}.term:hover,.term:focus,.term[aria-expanded=true]{transform:none;background:#ffe49b;color:#20231f}#def{position:fixed;width:min(318px,92vw);z-index:20;padding:15px 17px;border:2px solid var(--ink);border-radius:12px;background:#fffef7;box-shadow:3px 4px;font:16px/1.45 Arial;max-height:45vh;overflow:auto}#def b{display:block;font:bold 20px Georgia;margin-bottom:5px}.extra{max-width:68ch;margin:24px auto 4px;padding:0 0 0 18px;border-left:4px solid var(--gold)}.extra b{font:bold 23px Georgia;display:block;margin-bottom:6px}header div{display:flex;align-items:center;gap:15px}
 @media(max-width:830px){nav a{font-size:0}nav a::before{content:attr(data-n);font-size:15px}nav a:first-child::before{content:'↑'}article,.chapter article,.chapter article:nth-child(even){display:block;padding:26px 0}.lab{margin:18px auto 0;max-width:500px}article p{max-width:none}.story{font-size:16px}.chapter{padding:26px 0}.intro p{font-size:16px}header div{gap:6px}#motion{font-size:12px}h1{font-size:clamp(37px,8vw,54px)}}
 @media(max-width:480px){header a{display:none}main{width:94%}.phase{font-size:16px}.tools{flex-wrap:wrap}.controls{padding:12px 6px}.controls button{font-size:13px}.pair p{font-size:14px}.pair h3{font-size:15px;padding:8px 1px}.lab svg text{font-size:20px}.stamp{letter-spacing:.5px}#motion{font-size:11px}.extra{font-size:16px}.play{min-width:82px}}
-</style>
+body{--ink:#242521;--gold:#e5be68;--mint:#87b5d1;background:#faf8f2;font-family:Georgia,serif}main{max-width:1090px}header{border-bottom:1px solid}header .logo{font-size:24px}nav{background:#faf8f2;padding:10px 0 24px;isolation:isolate}nav a,nav a.active,nav a:hover{position:relative;background:none;color:#343430;border-radius:0;font-weight:400}nav a.active,nav a:hover{color:#9e351d;text-decoration:underline;text-underline-offset:5px}nav svg{position:absolute;bottom:1px;width:100%;height:25px;pointer-events:none;z-index:-1}
+h1{font-weight:normal;font-size:clamp(54px,6vw,85px);letter-spacing:-.064em;line-height:1.02}h2,.chapter article h2{font-weight:normal;letter-spacing:-.035em}.lab,aside,.scene,aside+aside .scene,.art,.pair aside{box-shadow:none;border:0;background:transparent;border-radius:0}.scene,.art{background:#f2efe6}aside+aside .scene{background:#f2efe6}.intro p,.story,.extra,.pair p{line-height:1.52;font-size:19px}.pair p{margin:14px 0}.intro{margin-bottom:32px}.chapter{border-top:1px solid #aaa89c;padding:54px 0}.pair{gap:42px}h3,aside+aside h3{background:none;text-align:left;border:0;font:italic 23px Georgia;color:#205783;padding:7px 0;border-top:3px solid}aside+aside h3{color:#a73823}
+.unison .pair{display:block}.unison aside{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}.controls{border:0;border-bottom:1px solid #b9b5aa}.phase,.read,.controls,.story small,.story a{font:15px/1.45 Arial,sans-serif}.story a{color:#205783}.read{font-size:12px}.extra{border-color:#b0a38c;margin-top:40px}.extra b{font-weight:normal;font-style:italic}.term{color:#205783}.term:focus,.term:hover{background:#f2e7cc}button,.controls button,#def,.play{border-radius:3px;box-shadow:none}.play,.controls button,.controls button[aria-pressed=true]{background:#263e51;color:#faf8f2;border:1px solid #263e51}.controls button[aria-pressed=false]{background:transparent;color:#263e51}.play:hover{background:#205783}.chapter article{border:0;margin-top:24px;padding:24px 0}.chapter article h2{margin-top:0}.lab .tools button{box-shadow:none}.intro p{max-width:63ch}.story small{font-size:13px}#book>article{padding:62px 0}.stamp{display:none}
+@media(max-width:830px){.chapter{padding:30px 0}#book>article{padding:28px 0}.pair{gap:14px}.pair p,.intro p,.extra,.story{font-size:17px}.unison aside{display:block}.unison .scene{max-width:440px;margin:auto}h1{font-size:52px}.pair h3{font-size:19px}.lab .controls button{padding:9px}.pair .term{max-width:100%;white-space:normal}.intro{margin-bottom:20px}}
+@media(max-width:560px){.split .pair p{font-size:15px;line-height:1.36}.pair h3{font-size:16px}.split .pair{gap:10px}.intro{text-align:left}.split .scene text{font-size:23px}h1{font-size:45px}.phase{font-size:14px}.chapter article h2{font-size:29px}.unison .scene text{font-size:20px}}
+nav{gap:0}nav a{min-width:0}nav svg{left:0}nav circle{transform-box:fill-box;transform-origin:center;transform:scaleX(var(--ratio,1))}</style>
 <main id="start">
-<header><b class="logo"><svg style="width:42px" viewBox="0 0 50 50"><path d="M25 2 31 12 43 7 39 20 49 25 38 31 42 43 30 39 25 49 19 38 7 43 11 31 1 25 12 19 7 7 19 12Z" fill="#ffcd51" stroke="#20231f" stroke-width="2"/><path d="M21 19v5m8-5v5m-10 5q6 7 12 0" fill="none" stroke="#20231f" stroke-linecap="round" stroke-width="3"/></svg>Prime Time</b>
+<header><b class="logo"><svg viewBox="0 0 58 32" style="width:54px"><path d="M0 16H10C20 16 17 4 29 4S38 16 48 16H58" fill="none" stroke="#245d86" stroke-width="3"/><path d="M0 16H10C20 16 17 28 29 28S38 16 48 16H58" fill="none" stroke="#aa4129" stroke-width="3"/></svg>Prime Time</b>
 <div><button id="motion"></button><a href="https://varun-das.vercel.app/#projects">Varun Das ↗</a>
 </div></header>
 <nav aria-label="Jump to a chapter"><a href="#start" aria-label="Introduction">Start</a></nav>
 <div id="book"></div>
 <details><summary>About the guides and their scope</summary>
-<p>The animation compares the two arguments for the ordinary Riemann hypothesis (RH). It pairs steps by their job, even when the guides present them in a different order. The waves, stacks and digit game are illustrations. The guides use different weighted prime sums, and the diagrams omit technical estimates.</p>
-<p>Sources: <cite>The Alpöge–Claude proof of the Riemann hypothesis explained for the Riemann zeta function</cite> (November 2026 draft) and <cite>A guide to reading the OpenAI proof of the Riemann Hypothesis</cite> (v1.1, December 2026). The comparison on pp. 5–6 of the second guide uses a shortened version of the first argument. The first draft relies on the Lean development for parts of its main inequality.</p>
-<p>The guides also describe different extensions. Alpöge–Claude treats Dirichlet L-functions. OpenAI treats Dedekind zeta functions of number fields, which covers the Dirichlet case too.</p></details>
+<p>This page compares the two arguments for the ordinary Riemann hypothesis (RH). It pairs steps by their job, even when the guides present them in a different order. The waves, stacks and digit game are illustrations. The guides use different weighted prime sums, and the diagrams omit technical estimates.</p>
+<p>The two reading guides are <cite>The Alpöge–Claude proof of the Riemann hypothesis explained for the Riemann zeta function</cite> (November 2026 draft) and <cite>A guide to reading the OpenAI proof of the Riemann Hypothesis</cite> (v1.1, December 2026). The comparison on pp. 5–6 of the second guide uses a shortened version of the first argument. The Alpöge–Claude draft relies on the Lean development for parts of its main inequality.</p>
+</details>
 <a href="#start">↑ Back to the beginning</a><br><br></main>
 <div id="def" role="tooltip" hidden></div>
 <script>
-const $=q=>document.querySelector(q),ink='#20231f',orange='#ff6843',gold='#ffcd51',mint='#76ceb3',paper='#fff9eb';
+const $=q=>document.querySelector(q),ink='#20231f',orange='#db795a',gold='#e5be68',mint='#87b5d1',paper='#faf8f2';
 const text=(x,y,t,c='')=>'<text x="'+x+'" y="'+y+'" class="'+c+'">'+t+'</text>',path=(d,fill='none',w=3)=>'<path d="'+d+'" fill="'+fill+'" stroke="'+ink+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"/>',group=(x,y,v,s=1)=>'<g transform="translate('+x+' '+y+') scale('+s+')">'+v+'</g>',box=(x,y,w,h,c,r=10)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" stroke="'+ink+'" stroke-width="3" fill="'+c+'"/>',circle=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="'+ink+'" stroke-width="3"/>';
 function pal(x,y,c=orange,s=1,run=false){
-let edge=Array.from({length:32},(_,i)=>{let a=i*Math.PI/16,r=i%2?48:60;return(i?'L':'M')+r*Math.cos(a)+' '+r*Math.sin(a)}).join('')+'Z';
-return group(x,y,'<g class="'+(run?'run':'bob')+'">'+
-path(run?'M-18 35Q-31 78 -68 52M16 37Q19 70 56 63':'M-16 39L-19 73M16 39L20 73','none',7)+
-(run?path('M-65 60Q-91 60 -81 32Q-73 22 -59 48ZM48 68Q60 37 77 53L65 76Z',paper):path('M-12 79H-49Q-48 62 -15 66ZM14 79H49Q47 60 16 66Z',paper))+
-path('M-36 7Q-77 -16 -80 22M39 7Q73 29 81 -12','none',6)+circle(-80,24,10,paper)+circle(81,-16,10,paper)+
-path(edge,c)+ '<g class="blink">'+[-11,11].map(i=>group(i,-9,'<ellipse rx="12" ry="19" stroke="#20231f" stroke-width="3" fill="white"/>'+circle(4,3,5,ink))).join('')+'</g>'+path('M-12 17Q4 37 22 12Q7 20 -12 17Z',ink)+'</g>',s)}
-
+return group(x,y,circle(0,0,39,paper)+circle(0,0,26,c)+circle(0,0,7,ink),s)}
 const steps=[
-['Zero','Same start','Let a zero escape','The Riemann hypothesis (RH) says all nontrivial zeros of the zeta function lie on the vertical line at ½. Both arguments ask what would happen if one escaped.',
-'Imagine a zero to the right of ½. Call its horizontal position β. A zero on the left would have a matching one on the right.',
-'Start with the same hypothetical zero. The symmetry means that ruling out an escape to the right will settle both sides.',
-'All the zeros start on the line.','Our imaginary escapee is at β = 0.70.','§I.1','pp. 1, 8'],
-['Ripples','Same effect, different counts','Look for extra primes','Zeros contribute waves to the error in our predictions about primes. An escaped zero would sometimes produce an unusually large upward swing.',
-'Give prime powers different weights, like fading the volume as they approach a cutoff. Look for an excess in this smoothed count.',
-'Choose several intervals near a large number X. Slide the windows until their combined weighted prime count shows an excess.',
-'The middle line is the prediction.','One side adjusts the weights. The other chooses windows.','§§I.1, I.6','pp. 5–6, 8'],
-['Factors','Same principle','Can all those factors fit?','Chebyshev’s trick works because a positive whole number must be at least as big as the product of its distinct prime factors.',
-'Try a number at most 200. If 2, 3 and 5 divide it, the smallest possible number is 30. Add 7 and the minimum jumps to 210.',
-'The same limit applies here. But ordinary factor counts round down, and those errors can hide the tiny excess. Both teams need a more precise version of this trick.',
-'The product grows as each new prime arrives.','210 exceeds 200. No positive integer fits.','§§I.2–I.3','pp. 1–2, 7'],
-['Prime rules','Different arithmetic','Where do the factors come from?','Both teams want a smooth contribution close to 1/p from a prime p. This is where their mathematical tools part ways.',
-'The team uses an elliptic curve with complex multiplication. At certain primes called inert primes, derivatives of theta functions pick up prime factors at a predictable rate.',
-'For every prime p, Fermat’s rule says p divides xᵖ − x for whole numbers x. Dwork’s power series turns that rule into a precise rate.',
-'Watch the corrections to 1/p.','One rate sits just above 1/p, the other just below.','§§I.3–I.4','pp. 5–6, 13'],
-['Amplify','Same goal, different mechanisms','Make a tiny excess matter','The expected contribution already uses almost all the available room. Multiply the tiny excess enough times and it becomes impossible to hide.',
-'Repeat a step called a theta lift. Each lift collects divisibility again. A chain of m lifts magnifies the signal while the proof tracks costs in lattices, or grids of vectors.',
-'Build a table with a repeated arithmetic constraint. Pack it into a multidimensional array called a tensor. Multiplicity m makes the same small excess count m times.',
-'Each yellow piece stands for a small excess.','The excess grows with m on both sides.','§§I.4–I.7','pp. 1–2, 9, 14'],
-['Limit','Different contradictions','Build what should be impossible','Extra primes would impose a strict limit. Each proof independently builds an object that breaks its own limit.',
-'The required factors would leave too little room for independent vectors. A separate estimate shows the images of many maps actually fill nearly the whole space.',
-'A generalized rank measures how much information the tensor adds. Too many primes would cap that gain. Putting a shuffle rule and its reordered digits on opposite sides lets the construction exceed any fixed cap.',
-'First, assume the prime excess limits what can fit.','The constructions break those limits. The assumed excess must go.','§§I.5, I.7','pp. 2, 14–16'],
-['Why ½','Same threshold, different reasons','Why does ½ matter?','At scale X, the square root is the turning point. The two proofs reach it through different calculations. Try X = 100 as a small example.',
-'More lifts reduce one cost, X/m, but increase another, m. At m = √X they match. The total error stays near the square-root scale.',
-'An error of order m²/X limits amplification to just below √X. A ripple of size X⁽ᵝ⁻¹⁾ then grows roughly like X⁽ᵝ⁻½⁾, up to small losses.',
-'Increasing m helps, but creates costs.','At X = 100 the balance point is 10. OpenAI stays just below it.','§I.8','pp. 1, 14'],
-['Finish','Same conclusion','Back to the critical line','For any β above ½, the predicted excess eventually beats the allowed margin. That contradiction rules out our escaped zero.',
-'The lattice bound keeps the smoothed count under control. An off-line zero would violate that bound.',
-'The tensor construction rules out the excess in selected intervals. An off-line zero would force just such an excess.',
-'Right-hand escapes are impossible. Symmetry rules out the left too.','Both routes lead to RH. The elegance lies in how far one simple factor rule can go.','§§I.0–I.1, I.8','pp. 1–2, 5–6']
+  [
+    "Zeros",
+    "",
+    "A dot at 0.7",
+    "Mark a dot wherever the zeta function takes the value zero. The Riemann hypothesis (RH) says every one of its nontrivial zeros lies on the critical line, at horizontal position β = ½. What if a single dot lay a little farther to the right?",
+    "Why put the dot on the right? The zeta function has a symmetry. A zero at 0.3 would come with a partner at 0.7, at exactly the same height. If we can rule out everything to the right of ½, the left takes care of itself.",
+    "",
+    "The centre line marks β = ½.",
+    "The dot at 0.7 is hypothetical.",
+    "§I.1",
+    "pp. 1, 8"
+  ],
+  [
+    "Primes",
+    "",
+    "What would happen to the primes?",
+    "Up to 100 there are 25 primes. Up to 200 there are 46. For much larger numbers we have a good estimate of the count. Subtract the estimate from the actual count and the difference wobbles. A formula for counting primes expresses part of that wobble as a sum of waves, one for each zero. The farther right a zero sits, the faster its wave grows.",
+    "Alpöge and Claude count prime powers, including 4, 8 and 9. Each gets a weight that fades to zero as it approaches a cutoff. Moving the cutoff changes the smoothed count gradually.",
+    "OpenAI picks intervals near a large number X. A prime p in one of them contributes roughly log(p)/p. The intervals can move and change width, provided their combined length on a logarithmic scale stays fixed.",
+    "The horizontal line marks the expected value.",
+    "An off-line zero would sometimes push each count too far above its prediction.",
+    "§§I.1, I.6",
+    "pp. 5–6, 8"
+  ],
+  [
+    "Factors",
+    "",
+    "A number too small for its factors",
+    "Someone has chosen a positive whole number no bigger than 200. It’s divisible by 2, 3 and 5. Could it also be divisible by 7?",
+    "Chebyshev used this idea to count primes. Take the number of ways to choose 10 things out of 20. It equals 20! divided by two copies of 10!. Here 10! means the product of the integers from 1 to 10. Every prime between 10 and 20 divides the numerator. None divides either copy of 10!, so all four primes survive the division.",
+    "",
+    "Each new factor raises the minimum.",
+    "2 × 3 × 5 × 7 = 210. That rules out every number up to 200.",
+    "§§I.2–I.3",
+    "pp. 1–2, 7"
+  ],
+  [
+    "Rates",
+    "",
+    "How much does one prime contribute?",
+    "Pick a large prime p. In each argument its contribution to divisibility works out to about 1/p per unit of the construction. The next term depends on where the factors come from.",
+    "Alpöge and Claude use an elliptic curve with complex multiplication. For certain primes, called inert primes, the derivatives of theta functions pick up factors of p at a rate of 1/p + 1/p³ + 1/p⁵ + … . They have to account for the primes this leaves out.",
+    "Take 3⁵ − 3. The answer, 240, is divisible by 5. Fermat’s rule says that p divides xᵖ − x for every prime p and whole number x. OpenAI uses Dwork’s power series to turn this rule into a rate of 1/p − 1/p².",
+    "The first term is 1/p in each calculation.",
+    "The correction raises one rate and lowers the other.",
+    "§§I.3–I.4",
+    "pp. 5–6, 13"
+  ],
+  [
+    "Scale",
+    "",
+    "A small discrepancy, repeated m times",
+    "Suppose the prime count exceeds its prediction by a sliver. Count the contribution of each prime m times and the excess grows by a factor of m. How quickly do the errors grow?",
+    "Each step in a chain of transformations called theta lifts collects another round of divisibility. The steps have costs of their own. Some costs arise only at the ends of the chain, so a longer chain spreads those over more steps.",
+    "OpenAI stores a table of whole numbers in a tensor. An arithmetic test measures how often a remainder rule applies within the table. The proof builds in a multiplicity of m. Larger values of m make that test less precise.",
+    "Each yellow mark represents one copy of the excess.",
+    "At m = 6 the excess counts six times.",
+    "§§I.4–I.7",
+    "pp. 1–2, 9, 14"
+  ],
+  [
+    "Bounds",
+    "",
+    "The catch with zero",
+    "Every prime divides 0. So if an argument says a number has far too many factors for its size, you’d better check you haven’t spent the afternoon constructing 0.",
+    "If the vectors point in too few independent directions, the size estimate is too weak to rule out the excess. The proof estimates how much the outputs of many maps overlap. It finds enough independent directions to fill almost the whole space. That makes the comparison of sizes meaningful.",
+    "Here the danger is that the new columns merely repeat information already in the table. The proof measures the gain with a generalized rank. An excess of primes would put a fixed ceiling on the gain. A construction with shuffled digits beats any such ceiling.",
+    "What would make the construction useless?",
+    "Too few directions on the left, too little new information on the right.",
+    "§§I.5, I.7",
+    "pp. 2, 14–16"
+  ],
+  [
+    "½",
+    "",
+    "Where the square root enters",
+    "Let X stand for the scale of the numbers being counted. Set X to 100 for a moment so we can do the arithmetic in our heads.",
+    "Two of the costs per step are roughly X/m and m. At five steps they add up to 20 + 5. At ten steps they come to 10 + 10. At twenty they’re back to 5 + 20. The minimum comes at m = √X.",
+    "One error grows like m²/X. At m = 10 that expression reaches 1. The proof needs it to tend to zero as X grows, so it chooses m a little below √X, by a small power of X.",
+    "Follow the numbers as m increases.",
+    "At X = 100, the costs on the left meet at 10. On the right, 9²/100 = 0.81.",
+    "§I.8",
+    "pp. 1, 14"
+  ],
+  [
+    "Return",
+    "",
+    "What became of the dot at 0.7?",
+    "A zero at 0.7 would sometimes produce a contribution on the scale of X raised to 0.7. Divide by √X and you get X raised to 0.2. At a million that ratio is about 16. At a trillion it’s about 251.",
+    "The lattice calculation limits the smoothed count. The tensor calculation limits the count in selected intervals. In each case the hypothetical zero would eventually force a larger excess than the bound permits. The calculation works for any β greater than ½, however close. Symmetry rules out β below ½. That leaves every nontrivial zero on the critical line.",
+    "",
+    "The two dots stand for the hypothetical pair at 0.3 and 0.7.",
+    "Only the line at ½ remains possible for nontrivial zeros.",
+    "§§I.0–I.1, I.8",
+    "pp. 1–2, 5–6"
+  ]
 ];
 const clamp=x=>Math.min(1,Math.max(0,x)),arr=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function frame(index,right,t){
-const c=right?orange:mint, u=clamp((t-.12)/.76),a=u*u*(3-2*u),caption=s=>text(210,214,s),face=(x,y,s)=>pal(x,y+3*Math.sin(6*Math.PI*t),c,s,true);
+const c=[0,2,7].includes(index)?gold:right?orange:mint, u=clamp((t-.12)/.76),a=u*u*(3-2*u),caption=s=>text(210,214,s),face=(x,y,s)=>pal(x,y,c,s,true);
 switch(index){
 case 0:case 7:{
 let k=index===0?a:1-a;
@@ -117,27 +180,32 @@ draw(path('M40 292H520M280 45V292M40 286v12M520 286v12')+text(280,30,'critical l
 (v>60?path('M265 169H'+(x-61)+'M290 151h'+(x-353)+'M303 185h'+(x-365),'none',2)+circle(280,169,8,paper):'')+
 group(130,104,'<g transform="rotate(-8)">'+box(-81,-28,162,49,gold,22)+text(0,3,'ζ(s) = 0')+'</g>'+path('M12 37Q41 94 119 69M103 61l16 8-10 14','none',2))+
 pal(x,164,orange,.91,v>50)+(v>55?path('M461 94l11 -23M473 105l25 -12M480 120l20 1'):''),'A hypothetical zero at '+v/100+' with the other zeros on the half line');
-hint(v===50?'Back in line! Slide right to test a hypothetical escape.':'Slide the orange zero back to ½, or let it run farther.')}),
+hint(v===50?'At ½ the dot sits on the critical line.':'Move the dot with the slider. Its horizontal position is β.')}),
 ()=>choices(['On the line','Off the line'],i=>{
 let amp=i?84:27,points=Array.from({length:461},(_,j)=>[50+j,186-Math.sin(j/22)*(amp*(.44+j/750))]);
-draw(box(50,149,460,74,'#b4e8d7',0)+path('M50 186H510','none',1)+path('M'+points.join(' L'),'none',4)+text(280,293,'green = reference band')+text(280,328,'larger scales →')+pal(120,67,i?orange:mint,.55)+text(335,73,i?'A peak breaks through!':'Small fluctuations')+(i?path('M335 83q20 0 26 19m-11 -6 11 6 7 -11')+circle(361,186-amp*(.44+311/750),6,orange):''),'Illustrative oscillations around the expected count');hint('A sketch of the effect, not measured prime counts.')}),
+draw(box(50,149,460,74,'#b4e8d7',0)+path('M50 186H510','none',1)+path('M'+points.join(' L'),'none',4)+text(280,293,'shaded reference band')+text(280,328,'larger scales →')+pal(120,67,i?orange:mint,.55)+text(335,73,i?'Above the band':'Small fluctuations')+(i?path('M335 83q20 0 26 19m-11 -6 11 6 7 -11')+circle(361,186-amp*(.44+311/750),6,orange):''),'Illustrative oscillations around the expected count');hint('A sketch of the effect, not measured prime counts.')}),
 ()=>choices(['2 × 3 × 5','Add × 7'],i=>{
 let n=i?210:30;
-draw(text(280,50,'Minimum possible number')+[2,3,5,7].slice(0,3+i).map((p,j)=>group(280+(j-1-i*.5)*106,122,box(-34,-34,68,68,j===3?orange:gold)+text(0,13,p,'big')+(j<2+i?text(53,8,'×'):''))).join('')+box(55,210,450,44,paper)+box(55,210,n*2,44,i?orange:mint)+path('M455 194V268')+text(455,186,'200')+text(280,301,i?'210 > 200 !':'30 ≤ 200','big'),'Product '+n+' compared with limit 200');hint(i?'Impossible! Even the smallest multiple is 10 too big.':'30 fits. So do 60, 90, 120, 150 and 180.')}),
+draw(text(280,50,'Minimum possible number')+[2,3,5,7].slice(0,3+i).map((p,j)=>group(280+(j-1-i*.5)*106,122,box(-34,-34,68,68,j===3?orange:gold)+text(0,13,p,'big')+(j<2+i?text(53,8,'×'):''))).join('')+box(55,210,450,44,paper)+box(55,210,n*2,44,i?orange:mint)+path('M455 194V268')+text(455,186,'200')+text(280,301,i?'210 > 200 !':'30 ≤ 200','big'),'Product '+n+' compared with limit 200');hint(i?'Even the smallest multiple is 10 too big.':'30 fits. So do 60, 90, 120, 150 and 180.')}),
 ()=>slider(1,6,2,'Number of lifts',m=>{
-$('output').textContent=m+(m===1?' lift':' lifts');draw(text(280,42,'Divisibility collected')+Array.from({length:m},(_,j)=>group(58,271-j*36,box(0,0,232,34,j===5?orange:gold,6)+text(116,23,'+ prime factors'))).join('')+path('M35 125H516')+text(414,112,'size limit')+pal(410,214,m===6?orange:mint,.84)+text(280,335,'toy model · excess primes assumed'),'A growing stack of '+m+' layers against a fixed illustrative limit');hint(m===6?'Too much divisibility for the available size. The assumption fails.':'Add lifts to see a tiny mismatch accumulate. Real size costs grow too.')}),
+$('output').textContent=m+(m===1?' lift':' lifts');draw(text(280,42,'Divisibility collected')+Array.from({length:m},(_,j)=>group(58,271-j*36,box(0,0,232,34,j===5?orange:gold,6)+text(116,23,'+ prime factors'))).join('')+path('M35 125H516')+text(414,112,'size limit')+pal(410,214,m===6?orange:mint,.84)+text(280,335,'toy model · excess primes assumed'),'A growing stack of '+m+' layers against a fixed illustrative limit');hint(m===6?'The sixth layer crosses the line.':'Each lift adds a layer. Watch the black line.')}),
 ()=>choices(['Copy digits','Shuffle digits'],i=>{
 let row=(a,y,c)=>a.map((k,j)=>group(118+j*81,y,'<g class="shuffle" style="--shift:'+((k-1-j)*81)+'px">'+box(-30,-31,60,62,c)+text(0,13,k,'big')+'</g>')).join('');
 draw(text(280,38,'Original digits')+row([2,5,1,4,3],88,paper)+[0,1,2,3,4].map((j)=>path('M'+(118+j*81)+' 125 L'+(118+(i?[2,4,0,1,3][j]:j)*81)+' 193','none',2)).join('')+row(i?[1,4,2,3,5]:[2,5,1,4,3],230,i?gold:mint)+pal(89,300,orange,.43)+text(321,309,i?'Which order was chosen?':'A predictable copy.'),'Two rows of digits with their correspondence');hint(i?'The choice of order can carry information. The proof separates the shuffle rule from the result.':'Copying adds nothing new. Try choosing a different order.')}),
 ()=>slider(50,80,60,'Hypothetical real part beta',v=>{
 let b=v/100; $('output').textContent='β = '+b.toFixed(2);
-draw(text(280,40,'Xᵝ compared with √X')+[2,6,12].map((k,j)=>{let r=10**(k*(b-.5));return group(0,79+j*80,text(75,21,'X = 10'+['²','⁶','¹²'][j])+box(137,0,66+Math.log10(r)*63,31,v===50?mint:orange,5)+text(464,22,(r>=100?Math.round(r):+r.toFixed(2))+'×'))}).join('')+path('M203 62V293')+text(203,320,'1×')+text(410,320,'log scale'),'Ratios of a power to the square root for increasing X');hint(v===50?'At ½ the powers match exactly.':'Even at 0.51, the ratio eventually exceeds any fixed number.')}),
-()=>choices(['Claude','OpenAI'],i=>{draw(text(280,40,'Too many primes?')+path('M280 57v30m-9 -9 9 9 9 -9')+box(68,101,424,120,i?gold:mint,24)+pal(150,153,i?orange:gold,.66)+text(351,149,i?'Remainder rules':'Theta lifts')+text(351,184,i?'Tensor information':'Lattice size')+path('M280 227v30m-9 -9 9 9 9 -9')+text(280,298,'Contradiction!','big'),'Summary of the selected route');hint(i?'The tensor gains more information than the upper bound allows.':'Required divisibility exceeds what the size bounds allow.')})
+draw(text(280,40,'Xᵝ compared with √X')+[2,6,12].map((k,j)=>{let r=10**(k*(b-.5));return group(0,79+j*80,text(75,21,'X = 10'+['²','⁶','¹²'][j])+box(137,0,66+Math.log10(r)*63,31,v===50?mint:orange,5)+text(464,22,(r>=100?Math.round(r):+r.toFixed(2))+'×'))}).join('')+path('M203 62V293')+text(203,320,'1×')+text(410,320,'log scale'),'Ratios of a power to the square root for increasing X');hint(v===50?'At ½ the powers match exactly.':'For this value of β the ratio keeps growing as X increases.')}),
+()=>choices(['Claude','OpenAI'],i=>{draw(text(280,40,'Too many primes?')+path('M280 57v30m-9 -9 9 9 9 -9')+box(68,101,424,120,i?gold:mint,24)+pal(150,153,i?orange:gold,.66)+text(351,149,i?'Remainder rules':'Theta lifts')+text(351,184,i?'Tensor information':'Lattice size')+path('M280 227v30m-9 -9 9 9 9 -9')+text(280,298,'Contradiction','big'),'Summary of the selected route');hint(i?'The tensor gains more information than the upper bound allows.':'Required divisibility exceeds what the size bounds allow.')})
 ];
 
 scenes[id]()
 }
 const dictionary={
+'logarithmic scale':'On this scale equal distances mean equal ratios. Going from 10 to 20 covers the same distance as going from 100 to 200.',
+'log(p)':'The natural logarithm of p. Multiplying prime factors adds their logarithms, so each prime contributes its own share to the log of the product.',
+'theta lifts':'Transformations that use theta functions to carry information between spaces of functions. Each step in a chain contributes more divisibility.',
+'factorization':'Writing a positive integer as a product of primes. For 36 the only list of factors, apart from their order, is 2, 2, 3, 3.',
+
 'primes':'Whole numbers greater than 1 that divide evenly only by 1 and themselves. The first five are 2, 3, 5, 7 and 11.',
 'weighted prime count':'A sum in which each prime contributes a chosen amount instead of a single tally mark. Weights can emphasize one range of primes over another.',
 'generalized rank':'A measurement of how much independent information a table carries, taking account of how the information is arranged.',
@@ -176,34 +244,87 @@ const dictionary={
 'Dedekind zeta functions':'Zeta functions for number fields, larger systems of numbers with their own version of prime factorization. The ordinary zeta function is the case of the rational numbers.'
 };
 const words=Object.keys(dictionary).sort((a,b)=>b.length-a.length);
-const pattern=new RegExp('(?<![a-zA-Z])('+words.join('|')+')(?![a-zA-Z])','gi');
+const pattern=new RegExp('(?<![a-zA-Z])('+words.map(w=>w.replace('(','[(]').replace(')','[)]')).join('|')+')(?![a-zA-Z])','gi');
 function explain(s){return s.replace(pattern,w=>'<button type="button" class="term" aria-expanded="false">'+w+'</button>')}
 const experiments=[
-['The Riemann hypothesis','What if a zero <em>went rogue?</em>','Picture a map with a dot wherever the zeta function gives zero. The Riemann hypothesis says every one of its nontrivial zeros sits on the same vertical line, the critical line at ½.','Drag the orange zero away from the line. Then follow two arguments that use the primes to show why it can’t stay there.'],
-['Try the prediction','How big is too big?','Primes can clump together even when the hypothesis holds. The question is how large the fluctuations can get as we look at bigger numbers.','Switch between the two pictures. The green band is an illustrative reference. A single spike on a real chart would never settle RH. The argument needs a pattern at arbitrarily large scales.'],
-['Try the factor test','Does 7 fit too?','Find a positive number no bigger than 200 that is divisible by 2, 3 and 5. There are six choices. Now demand that it also be divisible by 7.','Notice how little you need to know. You can rule out every candidate without first finding the mysterious number.'],
-['Claude’s experiment','Stack the clues','Imagine each theta lift adding one layer of required divisibility. If the layers rise above the total size allowed, the object cannot satisfy both conditions.','Try six lifts. The cartoon holds the ceiling still. The real argument has to track changing costs and prove that enough independent vectors survive.'],
-['OpenAI’s experiment','Hide a message in a shuffle','Copying a known list tells you nothing new. Choosing the order of five distinct digits gives you 5 × 4 × 3 × 2 × 1 = 120 possible messages.','Watch where each digit goes. The proof keeps track of who has access to the shuffle rule and who sees the result. A fixed shuffle that everyone already knows would add no information.'],
-['Try the threshold','Even 0.51 matters','Think of X as the size of the numbers under study. Compare the size of a ripple Xᵝ with √X. Their ratio is X raised to the power β − ½.','At β = 0.51 the ratio grows slowly. It takes X = 10¹⁰⁰ to reach ten times the square-root scale. The argument can wait that long because it deals with arbitrarily large X.'],
-['The takeaway','Where’s the elegance?','For Alpöge and Claude, the surprise is finding just the right prime factors in the geometry of curves. For OpenAI, a rule about remainders becomes a limit on information.','Switch between the routes. Both get an extraordinary amount of mileage out of a simple observation about how big a number must be to contain its factors.']
+  [
+    "",
+    "Two roads to ½",
+    "What does the Riemann hypothesis have to do with the fact that 2 × 3 × 5 × 7 is bigger than 200?",
+    "A version of that calculation turns up in both proofs. Levent Alpöge and Claude apply it to grids of vectors. OpenAI applies it to tables of whole numbers. The question that leads them there is where the zeta function takes the value zero."
+  ],
+  [
+    "",
+    "A peak is easy to miss",
+    "Several waves can cancel each other. Even if one of them grows large, it may be near a trough just where you happen to look.",
+    "Both arguments need to find an excess at arbitrarily large scales. Choose “Off the line” to see the sort of peak they’re looking for. The drawing exaggerates the effect."
+  ],
+  [
+    "",
+    "11 × 13 × 17 × 19",
+    "Those four primes multiply to 46,189. The number of ways to choose 10 things out of 20 is 184,756, exactly four times as big.",
+    "Chebyshev’s trick is to run the reasoning backwards. If you know how big the number of choices can be, you get a limit on how many large prime factors can fit. Try it on the smaller example."
+  ],
+  [
+    "",
+    "What the stack leaves out",
+    "Add a layer for each theta lift. In this drawing, the sixth layer crosses a fixed line. In the proof the line moves too.",
+    "The calculation compares lattices, which are grids of points. The hard part is to estimate their sizes so accurately that the difference left over after the main terms cancel still means something."
+  ],
+  [
+    "",
+    "How many messages can you send with five digits?",
+    "Suppose we agree that 12345 means Monday and 12354 means Tuesday. You can send me a day of the week without changing a single digit. Five distinct digits give us 120 possible orders.",
+    "If I already know which order you’ll pick, the message tells me nothing. OpenAI puts the rule for the shuffle and its result on different sides of a line. That separation matters to the measure of information."
+  ],
+  [
+    "",
+    "Try 0.51",
+    "The slider compares X raised to β with √X. At 0.51 the last bar barely moves, even though X has reached a trillion.",
+    "For the ratio to reach 10 you’d have to take X all the way to 10¹⁰⁰. A proof that works at arbitrarily large scales can afford to wait."
+  ],
+  [
+    "",
+    "An elegant bit of arithmetic",
+    "There’s a small detail in the Alpöge argument worth keeping. Suppose the cost of repeating a step had grown like m². Balancing X/m against m² would have given an error on the scale of X raised to ⅔. Our dot at 0.7 would still be in trouble. A dot at 0.6 would slip past that test.",
+    "Getting that cost down to m puts the boundary exactly at ½. That’s one place to look for elegance in a very long proof."
+  ]
 ];
 const notes=[
-['How can a zero say anything about primes?','At input 2, adding 1/n² over all positive integers gives the same answer as multiplying 1/(1 − 1/p²) over all primes p. Expand the product and each integer appears once, thanks to unique prime factorization. This link lets formulas for prime counts involve the zeros of the zeta function.'],
-null,
-['Why the familiar trick runs out of steam','Among the numbers from 1 to 20 there are two multiples of 7. Dividing 20 by 7 gives about 2.86, so the exact count loses a fraction when we round down. Across many primes, those small differences can swamp the ripple. Both proofs need much finer control.'],
-['Try the prime 3','Suppose 3 is inert in the number system associated with the curve. The rate on the left is 3/(9 − 1) = 0.375. On the right it is (3 − 1)/9 ≈ 0.222. These are rates per unit of different constructions. What matters is that, for large primes, both approach 1/p in relative terms.'],
-null,null,null,
-['What does “extended” mean?','The comparison above follows the ordinary zeta function. The Alpöge–Claude guide also describes the result for Dirichlet L-functions. The OpenAI guide describes the extended Riemann hypothesis (ERH) for Dedekind zeta functions of number fields. This includes the ordinary and Dirichlet cases.']
+  [
+    "Why primes appear in a question about zeros",
+    "At 2 the zeta function adds up 1 + 1/4 + 1/9 + 1/16 + … . You get the same answer by multiplying one factor for each prime. For 2 use 1 + 1/4 + 1/16 + … . For 3 use 1 + 1/9 + 1/81 + … . Pick 1/4 from the first and 1/9 from the second and you get 1/36. Each positive integer has a unique prime factorization, so every term in the original sum turns up exactly once. This identity is the starting point for formulas that relate the zeros to the distribution of primes."
+  ],
+  null,
+  [
+    "Where rounding gets in the way",
+    "How many multiples of 7 are there up to 20? Dividing gives about 2.86, but the count is 2. The error is less than one. Add up such errors across many primes and they can bury the very effect you’re trying to measure."
+  ],
+  [
+    "Put p = 3",
+    "When 3 is inert, the series on the left adds up to 3/8. On the right the rate is 2/9. These rates measure different things, so the larger fraction doesn’t tell you which proof is better."
+  ],
+  null,
+  null,
+  [
+    "A change of units",
+    "OpenAI measures the excess on a scale divided by X. The contribution from a zero therefore looks like X raised to β − 1. Multiplying by nearly √X brings the exponent close to β − ½. For any fixed β above ½, the proof can keep the small losses below that gap."
+  ],
+  [
+    "How far do the arguments go?",
+    "The Alpöge–Claude guide also describes the result for Dirichlet L-functions. The OpenAI guide treats the extended Riemann hypothesis for Dedekind zeta functions of number fields. That includes the Dirichlet case."
+  ]
 ];
 const labIds=[null,1,2,null,3,4,5,6];
 function experiment(id){
  const [label,title,p,q]=experiments[id];
- return '<article><div class="story"><span class="stamp">'+label+'</span><h'+(id?2:1)+'>'+title+'</h'+(id?2:1)+'><p>'+explain(p)+'</p><p>'+explain(q)+'</p>'+(id?'':'<a href="#zero">Compare both arguments ↓</a><small>Hover, focus or tap a dotted term for its meaning.</small>')+'</div><aside class="lab" data-id="'+id+'"><div class="art"></div><div class="controls"><div class="tools"></div><div class="hint" aria-live="polite"></div></div></aside></article>'
+ return '<article><div class="story"><h'+(id?2:1)+'>'+title+'</h'+(id?2:1)+'><p>'+explain(p)+'</p><p>'+explain(q)+'</p>'+(id?'':'<a href="#zero">Start with the zeros ↓</a><small>Dotted words have definitions. Hover, tap or use Tab.</small>')+'</div><aside class="lab" data-id="'+id+'"><div class="art"></div><div class="controls"><div class="tools"></div><div class="hint" aria-live="polite"></div></div></aside></article>'
 }
 const ids=['zero','ripples','factors','rules','amplify','limit','half','finish'];
 $('nav').innerHTML+=steps.map(([name],i)=>'<a data-n="'+(i+1)+'" href="#'+ids[i]+'" aria-label="'+name+'">'+name+'</a>').join('');
-$('#book').innerHTML=experiment(0)+steps.map(([name,status,title,desc,l,r,,,refA,refB],i)=>
- '<section id="'+ids[i]+'" class="chapter"><div class="intro"><span class="stamp">'+(i+1)+' / 8 · '+status+'</span><h2>'+title+'</h2><p>'+explain(desc)+'</p></div><div class="pair">'+[l,r].map((v,j)=>'<aside><h3>'+(j?'OpenAI':'Alpöge &amp; Claude')+'</h3><div class="scene" aria-hidden="true"></div><p>'+explain(v)+'</p></aside>').join('')+'</div><div class="phase"></div><footer><button class="play"></button><input type="range" min="0" max="1000" aria-label="Compare both animations for '+name+'"></footer><small class="read">Alpöge–Claude '+refA+' · OpenAI '+refB+'</small>'+(notes[i]?'<div class="extra"><b>'+notes[i][0]+'</b>'+explain(notes[i][1])+'</div>':'')+(labIds[i]?experiment(labIds[i]):'')+'</section>').join('');
+$('#book').innerHTML=experiment(0)+steps.map(([name,status,title,desc,l,r,,,refA,refB],i)=>{
+const diagram=(copy,j)=>'<aside>'+(r?'<h3>'+(j?'OpenAI':'Alpöge &amp; Claude')+'</h3>':'')+'<div class="scene" aria-hidden="true"></div><p>'+explain(copy)+'</p></aside>';
+return '<section id="'+ids[i]+'" class="chapter '+(r?'split':'unison')+'"><div class="intro"><h2>'+title+'</h2><p>'+explain(desc)+'</p></div><div class="pair">'+diagram(l,0)+(r?diagram(r,1):'')+'</div><div class="phase"></div><footer><button class="play"></button><input type="range" min="0" max="1000" aria-label="Animation for '+name+'"></footer><small class="read">Alpöge–Claude '+refA+' · OpenAI '+refB+'</small>'+(notes[i]?'<div class="extra"><b>'+notes[i][0]+'</b>'+explain(notes[i][1])+'</div>':'')+(labIds[i]!==null?experiment(labIds[i]):'')+'</section>'}).join('');
 document.querySelectorAll('.lab').forEach(el=>mountLab(el,+el.dataset.id));
 let paused=reduce;
 const players=Array.from(document.querySelectorAll('.chapter'),(section,i)=>{
@@ -224,8 +345,11 @@ const players=Array.from(document.querySelectorAll('.chapter'),(section,i)=>{
 });
 function motion(){document.body.classList.toggle('off',paused);$('#motion').textContent=paused?'▶ Auto motion':'Ⅱ Pause motion';players.forEach(p=>paused?p.pause():p.resume())}
 $('#motion').onclick=()=>{paused=!paused;motion()};motion()
+$('nav').insertAdjacentHTML('beforeend','<svg viewBox="0 0 900 26" preserveAspectRatio="none" aria-hidden="true"><path d="M50 13H150 Q200 13 215 5H285Q300 5 325 13H350Q380 13 410 5H750Q790 5 805 13H850" fill="none" stroke="#245d86" stroke-width="2"/><path d="M50 13H150 Q200 13 215 21H285Q300 21 325 13H350Q380 13 410 21H750Q790 21 805 13H850" fill="none" stroke="#aa4129" stroke-width="2"/>'+arr(9,i=>'<g id="stop'+i+'">'+([0,1,3,8].includes(i)?circle(50+i*100,13,5,paper):circle(50+i*100,5,4,paper)+circle(50+i*100,21,4,paper))+'</g>')+'</svg>');
+function roundStops(){$('nav').style.setProperty('--ratio',900*25/(26*$('nav').clientWidth))}
+roundStops();addEventListener('resize',roundStops);
 const links=document.querySelectorAll('nav a');
-function mark(){let active=players.filter(p=>p.section.getBoundingClientRect().top<innerHeight*.32).length;links.forEach((el,j)=>el.classList.toggle('active',j===active))}
+function mark(){let active=players.filter(p=>p.section.getBoundingClientRect().top<innerHeight*.32).length;links.forEach((el,j)=>{el.classList.toggle('active',j===active);document.querySelectorAll('#stop'+j+' circle').forEach(dot=>dot.setAttribute('fill',j===active?gold:paper))})}
 addEventListener('scroll',mark,{passive:true});mark();
 const tip=$('#def');let current,pinned=false,timer;
 function hide(){clearTimeout(timer);if(current){current.removeAttribute('aria-describedby');current.setAttribute('aria-expanded','false')}tip.hidden=true;current=null;pinned=false}
